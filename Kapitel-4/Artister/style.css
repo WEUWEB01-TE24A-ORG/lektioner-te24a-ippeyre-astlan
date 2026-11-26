@@ -1,0 +1,114 @@
+/* Enkel CSS-reset */
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    
+
+}
+
+/* sidans */
+
+body {
+    background-color: rgb(62, 62, 62);
+}
+
+.kontainer {
+    background-color: rgb(0, 0, 0);
+    width: 800px;
+    margin: auto;
+    padding: 30px;
+
+}
+
+/*sidhuvud*/
+
+header {
+
+    h1 {
+        font-size: 60px;
+        text-align: center;
+        color: white;
+        font-family: "Bebas Neue", sans-serif;
+
+    }
+
+    nav {
+        margin-top: 15px;
+        text-align: center;
+       
+
+        a {
+            background-color: blue;
+            color: red;
+            text-decoration: none;
+            padding: 10px;
+            max-width: 100px;
+
+        }
+        a:hover {
+            background-color: brown;
+        }
+        a.aktiv {
+            background-color: brown;
+        }
+    }
+
+}
+
+main {
+    h2 {
+        padding: 15px;
+                    color: white;
+font-family: "Playfair Display", serif;
+text-align: center;
+    }
+
+    figure {
+        width: 400px;
+        padding: 20px;
+        background-color: beige;
+        margin: auto;
+        text-align: center;
+
+        figcaption { color: black;
+        font-family: "Bebas Neue", sans-serif;
+
+        }
+    }
+    p{
+        text-align: center;
+        color: white;
+font-family: "Playfair Display", serif;
+    }
+
+}
+footer{
+    p{
+       padding-top: 25px;
+            color: white;
+text-align: center;
+    }
+}
