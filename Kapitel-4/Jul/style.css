@@ -3,12 +3,13 @@ html {
     box-sizing: border-box;
 }
 
+root{
 scarlet-rush: #da2c38ff;
 turf-green: #226f54ff;
 willow-green: #87c38fff;
 lemon-chiffon: #f4f0bbff;
 dark-coffee: #43291fff;
-
+}
 *,
 *:before,
 *:after {
@@ -31,22 +32,24 @@ ul {
 img {
     max-width: 100%;
     height: auto;
-    
+
 
 }
 
 /* sidans */
 
 body {
-    background-color: rgb(62, 62, 62);
+   
+    background-image:  url(//i.guim.co.uk/img/media/878037530600fd636e2c2a97a82f7ecaaeecba37/0_0_1080_1920/master/1080.jpg?width=375&dpr=1&s=none&crop=none);
+    background-size: 2000px 1000px
 }
 
 .kontainer {
-    background-color: rgb(0, 0, 0);
+    background-color: #226f54ff;
     width: 800px;
     margin: auto;
     padding: 30px;
-
+    margin-top: 65px;
 }
 
 /*sidhuvud*/
@@ -56,7 +59,7 @@ header {
     h1 {
         font-size: 60px;
         text-align: center;
-        color: white;
+        color: #da2c38ff;
         font-family: "Bebas Neue", sans-serif;
 
     }
@@ -64,21 +67,23 @@ header {
     nav {
         margin-top: 15px;
         text-align: center;
-       
+
 
         a {
-            background-color: blue;
-            color: red;
+            background-color: #43291fff;
+            color: #da2c38ff;
             text-decoration: none;
             padding: 10px;
             max-width: 100px;
 
         }
+
         a:hover {
-            background-color: brown;
+            background-color: #f4f0bbff;
         }
+
         a.aktiv {
-            background-color: brown;
+            background-color: #f4f0bbff;
         }
     }
 
@@ -87,9 +92,9 @@ header {
 main {
     h2 {
         padding: 15px;
-                    color: white;
-font-family: "Playfair Display", serif;
-text-align: center;
+        color: white;
+        font-family: "Playfair Display", serif;
+        text-align: center;
     }
 
     figure {
@@ -99,22 +104,25 @@ text-align: center;
         margin: auto;
         text-align: center;
 
-        figcaption { color: black;
-        font-family: "Bebas Neue", sans-serif;
+        figcaption {
+            color: black;
+            font-family: "Bebas Neue", sans-serif;
 
         }
     }
-    p{
+
+    p {
         text-align: center;
         color: white;
-font-family: "Playfair Display", serif;
+        font-family: "Playfair Display", serif;
     }
 
 }
-footer{
-    p{
-       padding-top: 25px;
-            color: white;
-text-align: center;
+
+footer {
+    p {
+        padding-top: 25px;
+        color: white;
+        text-align: center;
     }
 }
